@@ -1,5 +1,4 @@
 # linux-cheat-sheet
-# Linux-cheat-sheet
 
  
 ## System Information Commands

@@ -1,4 +1,8 @@
-# Linux-cheat-sheet
+# Linux Cheat Sheet
+
+A practical command reference for Linux administration, system inspection, process management, storage, networking, and troubleshooting.
+
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
  
 ## System Information Commands
